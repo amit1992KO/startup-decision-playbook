@@ -95,6 +95,7 @@ Longer articles on the same ideas, from the Asymmetry blog:
 - [How to use Claude or ChatGPT with company knowledge, safely](https://www.amtry.app/blog/company-knowledge-on-your-own-ai-plan)
 - [AI enterprise search vs in-workflow assistant for startups](https://www.amtry.app/blog/enterprise-search-vs-in-flow-help)
 - [How to stop being the decision bottleneck at your startup](https://www.amtry.app/blog/founder-decision-bottleneck)
+- [ChatGPT Team vs a company memory: what does each know about your company?](https://www.amtry.app/blog/chatgpt-team-vs-company-memory)
 
 ## Contributing
 
