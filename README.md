@@ -83,19 +83,6 @@ Slack canvases, Confluence, Coda and plain text files all work. The fields matte
 - **The owner approves what goes out.** Prepared messages, CRM updates and launch notes wait for the person who owns them.
 - **Say when to look again.** A revisit trigger ("if a second customer asks for this") is more useful than a calendar date.
 
-## Further reading
-
-Longer articles on the same ideas, from the Asymmetry blog:
-
-- [Why decisions take so long at startups (and how to fix it)](https://www.amtry.app/blog/why-startup-decisions-wait)
-- [Product decisions from customer feedback at a small startup](https://www.amtry.app/blog/product-decisions-from-buyer-evidence)
-- [Engineers deciding what to build should start with buyer evidence](https://www.amtry.app/blog/engineers-who-decide-what-to-build)
-- [How to run technical sales without a sales engineer at a startup](https://www.amtry.app/blog/technical-sales-without-a-sales-engineer)
-- [How to keep sales and marketing in sync with engineering releases](https://www.amtry.app/blog/launch-what-shipped)
-- [How to use Claude or ChatGPT with company knowledge, safely](https://www.amtry.app/blog/company-knowledge-on-your-own-ai-plan)
-- [AI enterprise search vs in-workflow assistant for startups](https://www.amtry.app/blog/enterprise-search-vs-in-flow-help)
-- [How to stop being the decision bottleneck at your startup](https://www.amtry.app/blog/founder-decision-bottleneck)
-
 ## Contributing
 
 Improvements, new examples and translations are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
@@ -104,6 +91,3 @@ Improvements, new examples and translations are welcome. See [CONTRIBUTING.md](C
 
 [CC BY 4.0](LICENSE). Use, adapt and share the templates, including commercially, with attribution.
 
----
-
-Maintained by the team behind [Asymmetry](https://www.amtry.app), a Mac app that brings what your company already knows into the apps where you work.
